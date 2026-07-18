@@ -24,7 +24,7 @@ tzdata==2026.3
 ### 1. Clone the repository
 
 ```
-git clone <your-repo-url>
+git clone https://github.com/mirsajjad1/Hospital-Appointment-Management-System-API.git
 cd HospitalManagement
 ```
 
