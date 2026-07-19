@@ -48,6 +48,20 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
+### Optional: Configure email for password reset
+
+Set these environment variables to enable real email delivery from `/api/forgot-password/`:
+
+```
+EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
+EMAIL_HOST=smtp.example.com
+EMAIL_PORT=587
+EMAIL_HOST_USER=your-smtp-username
+EMAIL_HOST_PASSWORD=your-smtp-password
+EMAIL_USE_TLS=true
+DEFAULT_FROM_EMAIL=no-reply@yourdomain.com
+```
+
 ### 5. Create a superuser (Admin)
 
 ```
